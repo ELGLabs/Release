@@ -38,6 +38,15 @@
       ],
       "versions": [
         {
+          "version": "1.5.3",
+          "buildVersion": "24",
+          "date": "2026-12-04",
+          "localizedDescription": "• Sửa lỗi đăng nhập và tải dữ liệu bị portal từ chối (lỗi 403), cả trên app lẫn bản web iPhone.\n• Android: thông báo bản mới dẫn về Google Play, cài từ Play thì cập nhật ngay trong app.\n• Thêm mục Đánh giá trên Google Play trong màn Giới thiệu.\n\nWidget cần quyền App Group group.org.elglabs.dluonline. Tự ký bằng Apple ID miễn phí thì quyền này bị gỡ và widget sẽ báo \"Chưa đồng bộ\" dù app đã có lịch; ký bằng tài khoản Apple Developer trả phí (bật App Groups) thì widget nhận dữ liệu bình thường.",
+          "downloadURL": "https://github.com/ELGLabs/Release/releases/download/OnlineDLU-v1.5.3/OnlineDLU-v1.5.3.ipa",
+          "size": 13907732,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.5.2",
           "buildVersion": "23",
           "date": "2026-11-14",
@@ -100,11 +109,11 @@
           "NSLocationWhenInUseUsageDescription": "Dùng vị trí khi mở bản đồ để hiển thị bạn trong khuôn viên DLU và chỉ đường."
         }
       },
-      "version": "1.5.2",
-      "versionDate": "2026-11-14",
-      "versionDescription": "• Chip đếm ngược nhịp LMS cạnh chip Dữ liệu trên Trang chủ, và nút Làm mới LMS ngay trong hộp thư.\n• Chấm lịch thi đổi sang đỏ tươi cho dễ thấy trong lưới lịch.\n• Mở lịch từ widget tới ngày của tiết kế tiếp không còn hiện đếm ngược sai như thể ngày đó là hôm nay.\n• Portal trả về một dòng dữ liệu lỗi không còn làm trắng cả màn Lịch, Thi hay Điểm; tân sinh viên chưa có điểm mở màn Điểm không còn bị sập.\n\nWidget cần quyền App Group group.org.elglabs.dluonline. Tự ký bằng Apple ID miễn phí thì quyền này bị gỡ và widget sẽ báo \"Chưa đồng bộ\" dù app đã có lịch; ký bằng tài khoản Apple Developer trả phí (bật App Groups) thì widget nhận dữ liệu bình thường.",
-      "downloadURL": "https://github.com/ELGLabs/Release/releases/download/OnlineDLU-v1.5.2/OnlineDLU-v1.5.2.ipa",
-      "size": 13904014
+      "version": "1.5.3",
+      "versionDate": "2026-12-04",
+      "versionDescription": "• Sửa lỗi đăng nhập và tải dữ liệu bị portal từ chối (lỗi 403), cả trên app lẫn bản web iPhone.\n• Android: thông báo bản mới dẫn về Google Play, cài từ Play thì cập nhật ngay trong app.\n• Thêm mục Đánh giá trên Google Play trong màn Giới thiệu.\n\nWidget cần quyền App Group group.org.elglabs.dluonline. Tự ký bằng Apple ID miễn phí thì quyền này bị gỡ và widget sẽ báo \"Chưa đồng bộ\" dù app đã có lịch; ký bằng tài khoản Apple Developer trả phí (bật App Groups) thì widget nhận dữ liệu bình thường.",
+      "downloadURL": "https://github.com/ELGLabs/Release/releases/download/OnlineDLU-v1.5.3/OnlineDLU-v1.5.3.ipa",
+      "size": 13907732
     }
   ],
   "news": []
