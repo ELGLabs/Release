@@ -38,6 +38,15 @@
       ],
       "versions": [
         {
+          "version": "2.0.0",
+          "buildVersion": "25",
+          "date": "2026-12-24",
+          "localizedDescription": "• Giao diện Hiện đại mới với lịch trong ngày, lối tắt và thanh điều hướng nổi. Bạn vẫn có thể chọn Cổ điển trong Cài đặt.\n• Tìm phòng trống theo ngày, tiết và dãy nhà. Lọc theo số chỗ học và mở bản đồ để tìm đường đến tòa nhà.\n• Xem lịch tuần, tìm giờ trống để học nhóm, xếp giờ làm bài trước hạn và hẹn giờ tập trung.\n• Theo dõi số buổi nghỉ, đặt GPA mục tiêu, lập kế hoạch tốt nghiệp và sao lưu lịch cá nhân.\n• Chọn thời điểm nhắc thi và nhận thông báo khi lịch học, lịch thi, điểm hoặc bài tập LMS thay đổi.\n• Sắp xếp lại Cài đặt, hỗ trợ chữ lớn và chuyển tab mượt hơn. Cải thiện đồng bộ khi mạng yếu và giữ lịch nhắc khi tải dữ liệu gặp lỗi.\n\nWidget lịch cần quyền App Group group.org.elglabs.dluonline. Khi tự ký bằng Apple ID miễn phí, widget có thể báo “Chưa đồng bộ”. Để dùng widget, hãy bật App Groups khi ký bằng tài khoản Apple Developer trả phí.",
+          "downloadURL": "https://github.com/ELGLabs/Release/releases/download/OnlineDLU-v2.0.0/OnlineDLU-v2.0.0.ipa",
+          "size": 15353137,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.5.3",
           "buildVersion": "24",
           "date": "2026-12-04",
@@ -109,11 +118,11 @@
           "NSLocationWhenInUseUsageDescription": "Dùng vị trí khi mở bản đồ để hiển thị bạn trong khuôn viên DLU và chỉ đường."
         }
       },
-      "version": "1.5.3",
-      "versionDate": "2026-12-04",
-      "versionDescription": "• Sửa lỗi đăng nhập và tải dữ liệu bị portal từ chối (lỗi 403), cả trên app lẫn bản web iPhone.\n• Android: thông báo bản mới dẫn về Google Play, cài từ Play thì cập nhật ngay trong app.\n• Thêm mục Đánh giá trên Google Play trong màn Giới thiệu.\n\nWidget cần quyền App Group group.org.elglabs.dluonline. Tự ký bằng Apple ID miễn phí thì quyền này bị gỡ và widget sẽ báo \"Chưa đồng bộ\" dù app đã có lịch; ký bằng tài khoản Apple Developer trả phí (bật App Groups) thì widget nhận dữ liệu bình thường.",
-      "downloadURL": "https://github.com/ELGLabs/Release/releases/download/OnlineDLU-v1.5.3/OnlineDLU-v1.5.3.ipa",
-      "size": 13907732
+      "version": "2.0.0",
+      "versionDate": "2026-12-24",
+      "versionDescription": "• Giao diện Hiện đại mới với lịch trong ngày, lối tắt và thanh điều hướng nổi. Bạn vẫn có thể chọn Cổ điển trong Cài đặt.\n• Tìm phòng trống theo ngày, tiết và dãy nhà. Lọc theo số chỗ học và mở bản đồ để tìm đường đến tòa nhà.\n• Xem lịch tuần, tìm giờ trống để học nhóm, xếp giờ làm bài trước hạn và hẹn giờ tập trung.\n• Theo dõi số buổi nghỉ, đặt GPA mục tiêu, lập kế hoạch tốt nghiệp và sao lưu lịch cá nhân.\n• Chọn thời điểm nhắc thi và nhận thông báo khi lịch học, lịch thi, điểm hoặc bài tập LMS thay đổi.\n• Sắp xếp lại Cài đặt, hỗ trợ chữ lớn và chuyển tab mượt hơn. Cải thiện đồng bộ khi mạng yếu và giữ lịch nhắc khi tải dữ liệu gặp lỗi.\n\nWidget lịch cần quyền App Group group.org.elglabs.dluonline. Khi tự ký bằng Apple ID miễn phí, widget có thể báo “Chưa đồng bộ”. Để dùng widget, hãy bật App Groups khi ký bằng tài khoản Apple Developer trả phí.",
+      "downloadURL": "https://github.com/ELGLabs/Release/releases/download/OnlineDLU-v2.0.0/OnlineDLU-v2.0.0.ipa",
+      "size": 15353137
     }
   ],
   "news": []
