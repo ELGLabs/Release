@@ -38,6 +38,15 @@
       ],
       "versions": [
         {
+          "version": "2.0.2",
+          "buildVersion": "27",
+          "date": "2026-12-30",
+          "localizedDescription": "• Khắc phục lỗi không hiện thời khóa biểu học kỳ II, nhất là các tuần đầu tháng 1 và tuần giao năm.\n• Đồng bộ cách tính tuần giữa Trang chủ, Lịch tháng, Lịch tuần và dữ liệu lưu trên máy.\n• Sửa cách xác định tuần học khi tìm giờ trống và phân nhóm buổi nghỉ theo học kỳ.\n\nWidget lịch cần quyền App Group group.org.elglabs.dluonline. Khi tự ký bằng Apple ID miễn phí, widget có thể báo “Chưa đồng bộ”. Để dùng widget, hãy bật App Groups khi ký bằng tài khoản Apple Developer trả phí.",
+          "downloadURL": "https://github.com/ELGLabs/Release/releases/download/OnlineDLU-v2.0.2/OnlineDLU-v2.0.2.ipa",
+          "size": 15343789,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.0.1",
           "buildVersion": "26",
           "date": "2026-12-29",
@@ -127,11 +136,11 @@
           "NSLocationWhenInUseUsageDescription": "Dùng vị trí khi mở bản đồ để hiển thị bạn trong khuôn viên DLU và chỉ đường."
         }
       },
-      "version": "2.0.1",
-      "versionDate": "2026-12-29",
-      "versionDescription": "• Sửa lỗi GPA dự kiến vượt 4,00 khi học lại. Mỗi học phần chỉ tính tín chỉ một lần và giữ điểm cao nhất.\n• Cho phép sửa và xoá GPA mục tiêu. Nếu số tín chỉ mới chưa đủ để đạt mục tiêu, ứng dụng hiển thị GPA cao nhất khi đạt toàn A.\n• Phân biệt GPA hệ 4 của trường với điểm hệ 10 ước tính trên Trang chủ. Đọc đúng điểm dùng dấu phẩy và giữ kết quả mới nhất khi học kỳ chưa có tổng kết.\n\nWidget lịch cần quyền App Group group.org.elglabs.dluonline. Khi tự ký bằng Apple ID miễn phí, widget có thể báo “Chưa đồng bộ”. Để dùng widget, hãy bật App Groups khi ký bằng tài khoản Apple Developer trả phí.",
-      "downloadURL": "https://github.com/ELGLabs/Release/releases/download/OnlineDLU-v2.0.1/OnlineDLU-v2.0.1.ipa",
-      "size": 15344221
+      "version": "2.0.2",
+      "versionDate": "2026-12-30",
+      "versionDescription": "• Khắc phục lỗi không hiện thời khóa biểu học kỳ II, nhất là các tuần đầu tháng 1 và tuần giao năm.\n• Đồng bộ cách tính tuần giữa Trang chủ, Lịch tháng, Lịch tuần và dữ liệu lưu trên máy.\n• Sửa cách xác định tuần học khi tìm giờ trống và phân nhóm buổi nghỉ theo học kỳ.\n\nWidget lịch cần quyền App Group group.org.elglabs.dluonline. Khi tự ký bằng Apple ID miễn phí, widget có thể báo “Chưa đồng bộ”. Để dùng widget, hãy bật App Groups khi ký bằng tài khoản Apple Developer trả phí.",
+      "downloadURL": "https://github.com/ELGLabs/Release/releases/download/OnlineDLU-v2.0.2/OnlineDLU-v2.0.2.ipa",
+      "size": 15343789
     }
   ],
   "news": []
