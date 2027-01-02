@@ -38,6 +38,15 @@
       ],
       "versions": [
         {
+          "version": "2.0.3",
+          "buildVersion": "28",
+          "date": "2027-01-02",
+          "localizedDescription": "• Thêm giao diện Origin. Chọn ở bước 2 khi cài mới hoặc vào Cài đặt → Giao diện → Bố cục. Bạn có thể đổi bốn lối tắt trên Trang chủ.\n• Sửa lỗi hiển thị GPA và tín chỉ tích lũy của học kỳ cũ khi còn môn chờ điểm. Trang chủ, bảng điểm và mục tiêu GPA dùng cùng số liệu đã công bố.\n• Giữ đúng ngày khi chuyển giữa lịch tháng và lịch tuần. Mở thông báo lịch thi đến đúng ca, kể cả khi có nhiều ca cùng môn.\n• Cải thiện hiển thị học phí, học phần, thẻ sinh viên và chỉ đường trên bản đồ. Điều chỉnh nút và vùng cuộn khi dùng chữ lớn.\n• Cho phép sao lưu lịch cá nhân trước khi đăng xuất và kiểm tra tài khoản khi khôi phục từ tệp.\n\nWidget lịch cần quyền App Group group.org.elglabs.dluonline. Khi tự ký bằng Apple ID miễn phí, widget có thể báo “Chưa đồng bộ”. Để dùng widget, hãy bật App Groups khi ký bằng tài khoản Apple Developer trả phí.",
+          "downloadURL": "https://github.com/ELGLabs/Release/releases/download/OnlineDLU-v2.0.3/OnlineDLU-v2.0.3.ipa",
+          "size": 16654288,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.0.2",
           "buildVersion": "27",
           "date": "2026-12-30",
@@ -136,11 +145,11 @@
           "NSLocationWhenInUseUsageDescription": "Dùng vị trí khi mở bản đồ để hiển thị bạn trong khuôn viên DLU và chỉ đường."
         }
       },
-      "version": "2.0.2",
-      "versionDate": "2026-12-30",
-      "versionDescription": "• Khắc phục lỗi không hiện thời khóa biểu học kỳ II, nhất là các tuần đầu tháng 1 và tuần giao năm.\n• Đồng bộ cách tính tuần giữa Trang chủ, Lịch tháng, Lịch tuần và dữ liệu lưu trên máy.\n• Sửa cách xác định tuần học khi tìm giờ trống và phân nhóm buổi nghỉ theo học kỳ.\n\nWidget lịch cần quyền App Group group.org.elglabs.dluonline. Khi tự ký bằng Apple ID miễn phí, widget có thể báo “Chưa đồng bộ”. Để dùng widget, hãy bật App Groups khi ký bằng tài khoản Apple Developer trả phí.",
-      "downloadURL": "https://github.com/ELGLabs/Release/releases/download/OnlineDLU-v2.0.2/OnlineDLU-v2.0.2.ipa",
-      "size": 15343789
+      "version": "2.0.3",
+      "versionDate": "2027-01-02",
+      "versionDescription": "• Thêm giao diện Origin. Chọn ở bước 2 khi cài mới hoặc vào Cài đặt → Giao diện → Bố cục. Bạn có thể đổi bốn lối tắt trên Trang chủ.\n• Sửa lỗi hiển thị GPA và tín chỉ tích lũy của học kỳ cũ khi còn môn chờ điểm. Trang chủ, bảng điểm và mục tiêu GPA dùng cùng số liệu đã công bố.\n• Giữ đúng ngày khi chuyển giữa lịch tháng và lịch tuần. Mở thông báo lịch thi đến đúng ca, kể cả khi có nhiều ca cùng môn.\n• Cải thiện hiển thị học phí, học phần, thẻ sinh viên và chỉ đường trên bản đồ. Điều chỉnh nút và vùng cuộn khi dùng chữ lớn.\n• Cho phép sao lưu lịch cá nhân trước khi đăng xuất và kiểm tra tài khoản khi khôi phục từ tệp.\n\nWidget lịch cần quyền App Group group.org.elglabs.dluonline. Khi tự ký bằng Apple ID miễn phí, widget có thể báo “Chưa đồng bộ”. Để dùng widget, hãy bật App Groups khi ký bằng tài khoản Apple Developer trả phí.",
+      "downloadURL": "https://github.com/ELGLabs/Release/releases/download/OnlineDLU-v2.0.3/OnlineDLU-v2.0.3.ipa",
+      "size": 16654288
     }
   ],
   "news": []
